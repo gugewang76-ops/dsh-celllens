@@ -1,0 +1,15 @@
+node_modules
+build/
+.env*
+*.log
+__pycache__
+*.part
+*.cla
+!data/compact.cla
+.venv
+*.local
+.tmp/
+*.tgz
+.raw/
+*.pem
+*.key

@@ -1,0 +1,35 @@
+{
+  "source": "Human Protein Atlas v26.0",
+  "entry": "https://v26.proteinatlas.org/ENSG00000146648/subcellular",
+  "doi": "10.1126/science.aal3321",
+  "credit": "https://www.proteinatlas.org/about/licence",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "changes": "Stored unchanged. The interface provides display controls and a composite preview.",
+  "files": [
+    {
+      "name": "bf79ff2dfecff96dcd2fd4f437e18d5f2b2b5175981fc492c8fae183a76073e8.jpg",
+      "url": "https://images.proteinatlas.org/35/674_H5_5_blue_red_green.jpg",
+      "sha256": "45f2317efc4c93fb1c839c8eefb660b230fce2c924eb855dedb30dca06d6b8c8"
+    },
+    {
+      "name": "0e1756b288763d9be7dcd781f0b3f02e89dab5b1245def149f3902faf2b569d5.jpg",
+      "url": "https://images.proteinatlas.org/35/674_H5_5_blue.jpg",
+      "sha256": "bf3268d2f04d9940f5c50d9f60c710813ec28e37e2a1fbe9118273ffc41ee2f6"
+    },
+    {
+      "name": "9cb26c4e632c0893327c5aa54e66106fab518ee98d102f7f7d6e482588d7da6e.jpg",
+      "url": "https://images.proteinatlas.org/35/674_H5_5_green.jpg",
+      "sha256": "8a273f89c5fc51e83b04300d8443f34ba77d9a72d75a200041334e65e7161474"
+    },
+    {
+      "name": "ead29f52ed3000a0990cd919b0c2febd5c26a3a0940ca34cf9dc1cc800719d82.jpg",
+      "url": "https://images.proteinatlas.org/35/674_H5_5_red.jpg",
+      "sha256": "2151a99f60ccda002d9e77e3a62820418ea473308928092ed5112d7b87cc9990"
+    },
+    {
+      "name": "126afc8d402d71595ac377ba74c48ad765dca5b3c195a08846c58d00524c2977.jpg",
+      "url": "https://images.proteinatlas.org/35/674_H5_5_yellow.jpg",
+      "sha256": "751c3b00e32f07bbdf4aa49bd3aa3f5f62ffe85ecd15f8296f275f5366556683"
+    }
+  ]
+}

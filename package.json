@@ -1,0 +1,89 @@
+{
+  "name": "dsh-celllens",
+  "version": "0.1.4",
+  "type": "module",
+  "private": true,
+  "license": "SEE LICENSE IN LICENSE",
+  "description": "蛋白在哪里 · Human cell line expression and subcellular localization with traceable Human Protein Atlas images in DeepSeek Harness.",
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "cell-line",
+    "subcellular-localization",
+    "细胞系",
+    "蛋白定位",
+    "蛋白在哪里",
+    "蛋白表达",
+    "亚细胞定位"
+  ],
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./lib/client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json",
+    "./icon": "./assets/icon.svg",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "lib/client.js",
+    "src/*.js",
+    "data/compact.cla",
+    "skills",
+    "locale",
+    "assets/icon.svg",
+    "assets/icon.png",
+    "PRIVACY.md",
+    "NOTICES.md",
+    "docs/METHODS.md",
+    "docs/API.md",
+    "scripts/api.mjs",
+    "data/example/*.jpg",
+    "data/example/origin.json",
+    "LICENSE",
+    "data/clones.json"
+  ],
+  "engines": {
+    "dsh": ">=0.3.0-rc.4 <0.4.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-react",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-workspace",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-api-gateway",
+        "@deepseek-ai/dsh-api-remotes"
+      ]
+    }
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "api": "node scripts/api.mjs",
+    "verify": "node scripts/verify.mjs",
+    "package": "npm run build && npm test && npm pack --pack-destination build && npm run verify"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "react": "19.2.3",
+    "react-dom": "19.2.3"
+  },
+  "author": "gugewang76-ops",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gugewang76-ops/dsh-celllens.git"
+  },
+  "homepage": "https://github.com/gugewang76-ops/dsh-celllens#readme",
+  "bugs": {
+    "url": "https://github.com/gugewang76-ops/dsh-celllens/issues"
+  }
+}

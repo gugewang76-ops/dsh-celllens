@@ -1,0 +1,98 @@
+[
+  {
+    "clone": "D38B1",
+    "targets": [
+      "EGFR"
+    ],
+    "vendor": "Cell Signaling Technology",
+    "catalog": "4267",
+    "url": "https://www.cellsignal.com/products/primary-antibodies/egf-receptor-d38b1-rabbit-monoclonal-antibody/4267"
+  },
+  {
+    "clone": "DO-1",
+    "targets": [
+      "TP53"
+    ],
+    "vendor": "Cell Signaling Technology",
+    "catalog": "18032",
+    "url": "https://www.cellsignal.com/products/primary-antibodies/p53-do-1-mouse-monoclonal-antibody/18032"
+  },
+  {
+    "clone": "AC-15",
+    "targets": [
+      "ACTB"
+    ],
+    "vendor": "Sigma-Aldrich",
+    "catalog": "A5441",
+    "url": "https://www.sigmaaldrich.com/US/en/product/sigma/a5441"
+  },
+  {
+    "clone": "D21H3",
+    "targets": [
+      "VIM"
+    ],
+    "vendor": "Cell Signaling Technology",
+    "catalog": "5741",
+    "url": "https://www.cellsignal.com/products/primary-antibodies/vimentin-d21h3-rabbit-monoclonal-antibody/5741"
+  },
+  {
+    "clone": "24E10",
+    "targets": [
+      "CDH1"
+    ],
+    "vendor": "Cell Signaling Technology",
+    "catalog": "96743",
+    "url": "https://www.cellsignal.com/products/primary-antibodies/e-cadherin-24e10-rabbit-monoclonal-antibody-bsa-and-azide-free/96743"
+  },
+  {
+    "clone": "14C10",
+    "targets": [
+      "GAPDH"
+    ],
+    "vendor": "Cell Signaling Technology",
+    "catalog": "2118",
+    "url": "https://www.cellsignal.com/products/primary-antibodies/gapdh-14c10-rabbit-monoclonal-antibody/2118"
+  },
+  {
+    "clone": "D3B5",
+    "targets": [
+      "MKI67"
+    ],
+    "vendor": "Cell Signaling Technology",
+    "catalog": null,
+    "url": "https://www.cellsignal.com/products/antibodies/ki-67"
+  },
+  {
+    "clone": "4C11",
+    "targets": [
+      "LMNA"
+    ],
+    "vendor": "Cell Signaling Technology",
+    "catalog": "4777",
+    "url": "https://www.cellsignal.com/products/primary-antibodies/lamin-a-c-4c11-mouse-monoclonal-antibody/4777"
+  },
+  {
+    "clone": "D6F1",
+    "targets": [
+      "HSPD1"
+    ],
+    "vendor": "Cell Signaling Technology",
+    "catalog": "12165",
+    "url": "https://www.cellsignal.com/products/primary-antibodies/hsp60-d6f1-rabbit-monoclonal-antibody/12165"
+  },
+  {
+    "clone": "D1H2",
+    "targets": [
+      "H3-3A",
+      "H3-3B",
+      "H3C1",
+      "H3C2",
+      "H3C3",
+      "H3C4"
+    ],
+    "vendor": "Cell Signaling Technology",
+    "catalog": "4499",
+    "url": "https://www.cellsignal.com/products/4499/datasheet?images=1&size=A4",
+    "family": "总 H3，列出部分候选，不能区分成员"
+  }
+]
